@@ -1,0 +1,514 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		A10000001A000000000001 /* HiveSwarmApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000001A000000000002 /* HiveSwarmApp.swift */; };
+		A10000001A000000000003 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000001A000000000004 /* ContentView.swift */; };
+		A10000001A000000000005 /* HiveCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000001A000000000006 /* HiveCoordinator.swift */; };
+		A10000001A000000000007 /* SwarmManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000001A000000000008 /* SwarmManager.swift */; };
+		A10000001A000000000009 /* AgentSpawner.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000001A00000000000A /* AgentSpawner.swift */; };
+		A10000001A00000000000B /* CollectiveMemory.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000001A00000000000C /* CollectiveMemory.swift */; };
+		A10000001A00000000000D /* Agent.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000001A00000000000E /* Agent.swift */; };
+		A10000001A00000000000F /* SwarmTask.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000001A000000000010 /* SwarmTask.swift */; };
+		A10000001A000000000011 /* MemoryNode.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000001A000000000012 /* MemoryNode.swift */; };
+		A10000001A000000000013 /* HiveDashboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000001A000000000014 /* HiveDashboardView.swift */; };
+		A10000001A000000000015 /* SwarmVisualizationView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000001A000000000016 /* SwarmVisualizationView.swift */; };
+		A10000001A000000000017 /* AgentNodeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000001A000000000018 /* AgentNodeView.swift */; };
+		A10000001A000000000019 /* MemoryMapView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000001A00000000001A /* MemoryMapView.swift */; };
+		A10000001A00000000001B /* RealTimeMetricsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000001A00000000001C /* RealTimeMetricsView.swift */; };
+		A10000001A00000000001D /* ConvexService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000001A00000000001E /* ConvexService.swift */; };
+		A10000001A00000000001F /* NetworkingUtils.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000001A000000000020 /* NetworkingUtils.swift */; };
+		A10000001A000000000021 /* Extensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000001A000000000022 /* Extensions.swift */; };
+		A10000001A000000000023 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A10000001A000000000024 /* Assets.xcassets */; };
+		A10000001A000000000025 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A10000001A000000000026 /* Preview Assets.xcassets */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		A10000001A000000000027 /* HiveSwarm.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = HiveSwarm.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A10000001A000000000002 /* HiveSwarmApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HiveSwarmApp.swift; sourceTree = "<group>"; };
+		A10000001A000000000004 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		A10000001A000000000006 /* HiveCoordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HiveCoordinator.swift; sourceTree = "<group>"; };
+		A10000001A000000000008 /* SwarmManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SwarmManager.swift; sourceTree = "<group>"; };
+		A10000001A00000000000A /* AgentSpawner.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AgentSpawner.swift; sourceTree = "<group>"; };
+		A10000001A00000000000C /* CollectiveMemory.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CollectiveMemory.swift; sourceTree = "<group>"; };
+		A10000001A00000000000E /* Agent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Agent.swift; sourceTree = "<group>"; };
+		A10000001A000000000010 /* SwarmTask.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SwarmTask.swift; sourceTree = "<group>"; };
+		A10000001A000000000012 /* MemoryNode.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MemoryNode.swift; sourceTree = "<group>"; };
+		A10000001A000000000014 /* HiveDashboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HiveDashboardView.swift; sourceTree = "<group>"; };
+		A10000001A000000000016 /* SwarmVisualizationView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SwarmVisualizationView.swift; sourceTree = "<group>"; };
+		A10000001A000000000018 /* AgentNodeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AgentNodeView.swift; sourceTree = "<group>"; };
+		A10000001A00000000001A /* MemoryMapView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MemoryMapView.swift; sourceTree = "<group>"; };
+		A10000001A00000000001C /* RealTimeMetricsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RealTimeMetricsView.swift; sourceTree = "<group>"; };
+		A10000001A00000000001E /* ConvexService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConvexService.swift; sourceTree = "<group>"; };
+		A10000001A000000000020 /* NetworkingUtils.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NetworkingUtils.swift; sourceTree = "<group>"; };
+		A10000001A000000000022 /* Extensions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Extensions.swift; sourceTree = "<group>"; };
+		A10000001A000000000024 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		A10000001A000000000026 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		A10000001A000000000028 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		A10000001A000000000029 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		A10000001A00000000002A /* HiveSwarm */ = {
+			isa = PBXGroup;
+			children = (
+				A10000001A000000000002 /* HiveSwarmApp.swift */,
+				A10000001A000000000004 /* ContentView.swift */,
+				A10000001A00000000002B /* Core */,
+				A10000001A00000000002C /* Views */,
+				A10000001A00000000002D /* Models */,
+				A10000001A00000000002E /* Services */,
+				A10000001A00000000002F /* Utils */,
+				A10000001A000000000030 /* Resources */,
+				A10000001A000000000028 /* Info.plist */,
+			);
+			path = HiveSwarm;
+			sourceTree = "<group>";
+		};
+		A10000001A00000000002B /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				A10000001A000000000031 /* HiveCoordinator */,
+				A10000001A000000000032 /* SwarmManager */,
+				A10000001A000000000033 /* AgentSpawner */,
+				A10000001A000000000034 /* CollectiveMemory */,
+			);
+			path = Core;
+			sourceTree = "<group>";
+		};
+		A10000001A000000000031 /* HiveCoordinator */ = {
+			isa = PBXGroup;
+			children = (
+				A10000001A000000000006 /* HiveCoordinator.swift */,
+			);
+			path = HiveCoordinator;
+			sourceTree = "<group>";
+		};
+		A10000001A000000000032 /* SwarmManager */ = {
+			isa = PBXGroup;
+			children = (
+				A10000001A000000000008 /* SwarmManager.swift */,
+			);
+			path = SwarmManager;
+			sourceTree = "<group>";
+		};
+		A10000001A000000000033 /* AgentSpawner */ = {
+			isa = PBXGroup;
+			children = (
+				A10000001A00000000000A /* AgentSpawner.swift */,
+			);
+			path = AgentSpawner;
+			sourceTree = "<group>";
+		};
+		A10000001A000000000034 /* CollectiveMemory */ = {
+			isa = PBXGroup;
+			children = (
+				A10000001A00000000000C /* CollectiveMemory.swift */,
+			);
+			path = CollectiveMemory;
+			sourceTree = "<group>";
+		};
+		A10000001A00000000002C /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				A10000001A000000000035 /* Screens */,
+				A10000001A000000000036 /* Components */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		A10000001A000000000035 /* Screens */ = {
+			isa = PBXGroup;
+			children = (
+				A10000001A000000000014 /* HiveDashboardView.swift */,
+			);
+			path = Screens;
+			sourceTree = "<group>";
+		};
+		A10000001A000000000036 /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				A10000001A000000000016 /* SwarmVisualizationView.swift */,
+				A10000001A000000000018 /* AgentNodeView.swift */,
+				A10000001A00000000001A /* MemoryMapView.swift */,
+				A10000001A00000000001C /* RealTimeMetricsView.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		A10000001A00000000002D /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				A10000001A00000000000E /* Agent.swift */,
+				A10000001A000000000010 /* SwarmTask.swift */,
+				A10000001A000000000012 /* MemoryNode.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		A10000001A00000000002E /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				A10000001A00000000001E /* ConvexService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		A10000001A00000000002F /* Utils */ = {
+			isa = PBXGroup;
+			children = (
+				A10000001A000000000020 /* NetworkingUtils.swift */,
+				A10000001A000000000022 /* Extensions.swift */,
+			);
+			path = Utils;
+			sourceTree = "<group>";
+		};
+		A10000001A000000000030 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				A10000001A000000000024 /* Assets.xcassets */,
+				A10000001A000000000037 /* Preview Content */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		A10000001A000000000037 /* Preview Content */ = {
+			isa = PBXGroup;
+			children = (
+				A10000001A000000000026 /* Preview Assets.xcassets */,
+			);
+			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+		A10000001A000000000038 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A10000001A000000000027 /* HiveSwarm.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		A10000001A000000000039 = {
+			isa = PBXGroup;
+			children = (
+				A10000001A00000000002A /* HiveSwarm */,
+				A10000001A000000000038 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		A10000001A00000000003A /* HiveSwarm */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A10000001A00000000003B /* Build configuration list for PBXNativeTarget "HiveSwarm" */;
+			buildPhases = (
+				A10000001A00000000003C /* Sources */,
+				A10000001A000000000029 /* Frameworks */,
+				A10000001A00000000003D /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = HiveSwarm;
+			productName = HiveSwarm;
+			productReference = A10000001A000000000027 /* HiveSwarm.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A10000001A00000000003E /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					A10000001A00000000003A = {
+						CreatedOnToolsVersion = 15.0;
+					};
+				};
+			};
+			buildConfigurationList = A10000001A00000000003F /* Build configuration list for PBXProject "HiveSwarm" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = A10000001A000000000039;
+			productRefGroup = A10000001A000000000038 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				A10000001A00000000003A /* HiveSwarm */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		A10000001A00000000003D /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A10000001A000000000025 /* Preview Assets.xcassets in Resources */,
+				A10000001A000000000023 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		A10000001A00000000003C /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A10000001A000000000001 /* HiveSwarmApp.swift in Sources */,
+				A10000001A000000000003 /* ContentView.swift in Sources */,
+				A10000001A000000000005 /* HiveCoordinator.swift in Sources */,
+				A10000001A000000000007 /* SwarmManager.swift in Sources */,
+				A10000001A000000000009 /* AgentSpawner.swift in Sources */,
+				A10000001A00000000000B /* CollectiveMemory.swift in Sources */,
+				A10000001A00000000000D /* Agent.swift in Sources */,
+				A10000001A00000000000F /* SwarmTask.swift in Sources */,
+				A10000001A000000000011 /* MemoryNode.swift in Sources */,
+				A10000001A000000000013 /* HiveDashboardView.swift in Sources */,
+				A10000001A000000000015 /* SwarmVisualizationView.swift in Sources */,
+				A10000001A000000000017 /* AgentNodeView.swift in Sources */,
+				A10000001A000000000019 /* MemoryMapView.swift in Sources */,
+				A10000001A00000000001B /* RealTimeMetricsView.swift in Sources */,
+				A10000001A00000000001D /* ConvexService.swift in Sources */,
+				A10000001A00000000001F /* NetworkingUtils.swift in Sources */,
+				A10000001A000000000021 /* Extensions.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		A10000001A000000000040 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		A10000001A000000000041 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		A10000001A000000000042 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"HiveSwarm/Resources/Preview Content\"";
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = HiveSwarm/Info.plist;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.hiveswarm.ios;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		A10000001A000000000043 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"HiveSwarm/Resources/Preview Content\"";
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = HiveSwarm/Info.plist;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.hiveswarm.ios;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		A10000001A00000000003B /* Build configuration list for PBXNativeTarget "HiveSwarm" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A10000001A000000000042 /* Debug */,
+				A10000001A000000000043 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A10000001A00000000003F /* Build configuration list for PBXProject "HiveSwarm" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A10000001A000000000040 /* Debug */,
+				A10000001A000000000041 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = A10000001A00000000003E /* Project object */;
+}
